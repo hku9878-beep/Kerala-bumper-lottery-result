@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lottery Result Lookup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">R</span><div><strong>RESULT LOOKUP</strong><small>Independent information portal</small></div></div>
+    <a class="admin-link" href="admin.html">Admin</a>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">RESULT SEARCH</p>
+      <h1>Check Your Result</h1>
+      <p class="sub">Enter the mobile number associated with your entry.</p>
+      <form id="searchForm" class="search-card">
+        <label for="mobile">Mobile number</label>
+        <input id="mobile" name="mobile" type="tel" inputmode="numeric" maxlength="15" placeholder="Enter mobile number" required>
+        <button type="submit">CHECK RESULT</button>
+        <p id="searchMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <section id="result" class="result-card" hidden aria-live="polite"></section>
+    <p class="disclaimer">Independent demo website. Not affiliated with or endorsed by Kerala State Lotteries or any government authority. Results entered by the site administrator are not official or independently verified. Never pay a fee or share OTPs to claim a prize.</p>
+  </main>
+  <footer>© <span id="year"></span> Result Lookup</footer>
+  <script src="app.js"></script>
+</body>
+</html>
