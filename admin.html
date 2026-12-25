@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | Result Lookup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand brand-link" href="index.html"><span class="brand-mark">R</span><div><strong>RESULT LOOKUP</strong><small>Admin panel</small></div></a>
+    <a class="admin-link" href="index.html">View site</a>
+  </header>
+  <main class="admin-main">
+    <section class="panel">
+      <p class="eyebrow">PRIVATE DEMO PANEL</p>
+      <h1>Admin access</h1>
+      <p class="sub">Create a password the first time you open this demo.</p>
+      <form id="authForm">
+        <label for="password" id="passwordLabel">Create password</label>
+        <input id="password" type="password" minlength="8" autocomplete="new-password" required placeholder="At least 8 characters">
+        <button id="authButton" type="submit">SET PASSWORD</button>
+        <p id="authMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+    <section id="editor" class="panel" hidden>
+      <div class="panel-heading"><div><p class="eyebrow">RESULT MANAGEMENT</p><h2>Add or update a result</h2></div><button id="logout" class="secondary small" type="button">Log out</button></div>
+      <form id="resultForm">
+        <label for="phone">Search mobile number</label>
+        <input id="phone" inputmode="numeric" maxlength="15" required placeholder="e.g. 98431 96988">
+        <label for="winner">Winner name</label>
+        <input id="winner" required placeholder="Winner name">
+        <label for="ticket">Ticket number</label>
+        <input id="ticket" required placeholder="Ticket number">
+        <label for="prize">Prize details</label>
+        <input id="prize" required placeholder="Prize details / amount">
+        <label for="draw">Draw / date (optional)</label>
+        <input id="draw" placeholder="Draw name or date">
+        <button type="submit">SAVE RESULT</button>
+        <p id="saveMessage" class="message" aria-live="polite"></p>
+      </form>
+      <div class="records-heading"><h3>Saved demo records</h3><button id="export" class="secondary small" type="button">Export JSON</button></div>
+      <div id="records" class="records"></div>
+      <p class="notice">Demo limitation: records and password are stored only in this browser. They are not shared with visitors on other devices and this client-side password is not secure for a public website. Before publishing, connect a secure server/database and server-side authentication.</p>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
